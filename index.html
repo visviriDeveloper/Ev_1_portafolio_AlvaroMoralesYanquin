@@ -1,59 +1,102 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Álvaro Morales Yanquin / VisviriDev</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
 </head>
 <body>
     <header class="header">
         <div class="logo">
             <strong>VisviriDev</strong>
-        </div>
-
+        </div> <!-- CORRECCIÓN 1: Se cerró el div del logo que faltaba -->
         <nav class="nav">
             <a href="#inicio">Inicio</a>
-            <a href="#sobremi">Sobre mi</a>
+            <a href="#sobremi">Sobre mí</a>
             <a href="#proyectos">Proyectos</a>
-            <a href="#contacto">Contactame</a>
+            <a href="#contacto">Contáctame</a>
         </nav>
     </header>
 
     <main>
-
         <section class="hero" id="inicio">
             <h1>Álvaro Morales Yanquin</h1>
-            <p>Estudiante de Ingenieria Informática en Duoc UC - Puerto Montt</p>
+            
+            <p>Estudiante de Ingeniería Informática en Duoc UC - Puerto Montt</p>
+
+            <div>
+                <img src="assets/header_logo.png" alt="Foto de perfil" class="hero-img">
+            </div>
+    
             <a href="#sobremi" class="boton">Saber más</a>
         </section>
-        
+
         <section class="sobremi" id="sobremi">
             <div class="titulo-seccion">
-                <h2>Hola, soy visviriDev</h2>
+                <h2>Hola, soy VisviriDev</h2>
                 <p>
                     Fiel al aprendizaje continuo. <br>
-                    En progreso de ser un desarrollador FullStack, entre las tecnologias actuales que manejo estan:
-                    <ul class="tecnologias">
-                       <li>Java / Spring</li>
-                       <li>SQL</li>
-                       <li>Docker</li> 
-                    </ul>
+                    En progreso de ser un desarrollador FullStack, entre las tecnologías actuales que manejo están:
                 </p>
             </div>
         </section>
 
-        <section class="proyectos" id="contacto">
-            
+        <section class="habilidades" id="habilidades">
+            <ul class="tecnologias">
+                <li class="tarjeta-tec">
+                    <div class="icono-tec">
+                        <i class="devicon-java-plain colored"></i>
+                        <i class="devicon-spring-plain colored"></i>
+                    </div>
+                    <h3>Java / Spring</h3>
+                    <p>Desarrollo backend robusto, creación de APIs RESTful y lógica de negocio.</p>
+                </li>
+
+                <li class="tarjeta-tec">
+                    <div class="icono-tec">
+                        <i class="devicon-sqlite-plain colored"></i>
+                    </div>
+                    <h3>SQL</h3>
+                    <p>Diseño de bases de datos relacionales, consultas estructuradas y optimización.</p>
+                </li>
+
+                <li class="tarjeta-tec">
+                    <div class="icono-tec">
+                        <i class="devicon-docker-plain colored"></i>
+                    </div>
+                    <h3>Docker</h3>
+                    <p>Contenedorización de aplicaciones y gestión de entornos de desarrollo aislados.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="proyectos" id="proyectos">
+            <h2>Proyectos</h2>
+            <div class="lista-proyectos">
+                <div class="tarjeta-proyecto">
+                    <h3>Gamerbox</h3>
+                    <p>Es una plataforma social orientada a jugadores de videojuegos, diseñada para resolver la fragmentación en el seguimiento del progreso (backlogs) a través de distintas plataformas (PlayStation, Xbox, Nintendo, PC).</p>
+                    <a href="https://github.com/visviriDeveloper/DSY1103-Gamerbox-07" target="_blank" rel="noopener noreferrer" class="boton-proyecto">Ver Repositorio</a>
+                </div>
+            </div>
         </section>
 
         <section class="contacto" id="contacto">
-
+            <h2>Contacto</h2>
         </section>
-
     </main>
+
+    <footer id="footer">
+        <p>VisviriDev - FullStack II - 2026 - Duoc UC Sede Puerto Montt</p>
+        <div class="redes-sociales">
+            <a href="https://github.com/visviriDeveloper" target="_blank" rel="noopener noreferrer" aria-label="GitHub de VisviriDev">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+            </a>
+        </div>
+    </footer>
 </body>
-<footer id="footer">
-    <p>VisviriDev - FullStack II - 2026 - Duoc UC Sede Puerto Montt</p>
-</footer>
 </html>
