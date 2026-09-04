@@ -1,0 +1,395 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+
+
+:root {
+    --bg-main: #0a0106;
+    --bg-card: rgba(20, 2, 12, 0.85);
+    --neon-red: #ff0055;
+    --neon-red-glow: #ff0033;
+    --neon-crimson: #8b0029;
+    --neon-pink: #ff2a75;
+    --text-primary: #ffffff;
+    --text-secondary: #ffb3c6;
+    --border-neon: #ff0055;
+    
+    --font-heading: 'Orbitron', sans-serif;
+    --font-mono: 'Share Tech Mono', monospace;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: var(--font-mono);
+    line-height: 1.6;
+    overflow-x: hidden;
+    background-image: 
+        linear-gradient(rgba(255, 0, 85, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 0, 85, 0.07) 1px, transparent 1px);
+    background-size: 30px 30px;
+    background-position: center center;
+}
+
+body::before {
+    content: " ";
+    display: block;
+    position: fixed;
+    top: 0; left: 0; bottom: 0; right: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%);
+    background-size: 100% 4px;
+    z-index: 1000;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+
+::selection {
+    background-color: var(--neon-red);
+    color: #000;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 5%;
+    background-color: rgba(10, 1, 6, 0.95);
+    border-bottom: 2px solid var(--neon-red);
+    box-shadow: 0 0 15px var(--neon-red);
+    z-index: 999;
+    backdrop-filter: blur(5px);
+}
+
+.logo strong {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--text-primary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 
+        0 0 5px var(--neon-red),
+        0 0 10px var(--neon-red),
+        0 0 20px var(--neon-red);
+}
+
+.nav a {
+    color: var(--text-primary);
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-family: var(--font-mono);
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.nav a:hover {
+    color: var(--neon-red);
+    text-shadow: 0 0 8px var(--neon-red);
+}
+
+main {
+    padding-top: 80px;
+}
+
+section {
+    padding: 5rem 10%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--text-primary);
+    text-shadow: 
+        0 0 5px var(--neon-red),
+        0 0 15px var(--neon-red);
+    margin-bottom: 2rem;
+    position: relative;
+    display: inline-block;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--neon-red);
+    box-shadow: 0 0 10px var(--neon-red);
+}
+
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: var(--font-heading);
+    font-size: 3.2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #fff;
+    text-shadow: 
+        0 0 7px var(--neon-red),
+        0 0 20px var(--neon-red),
+        0 0 40px var(--neon-red-glow);
+    margin-bottom: 0.8rem;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    color: var(--text-secondary);
+    letter-spacing: 1px;
+    margin-bottom: 2rem;
+}
+
+.hero-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--neon-red);
+    box-shadow: 
+        0 0 15px var(--neon-red),
+        inset 0 0 15px var(--neon-red);
+    margin-bottom: 2.5rem;
+    transition: transform 0.4s ease;
+}
+
+.hero-img:hover {
+    transform: scale(1.05) rotate(2deg);
+    box-shadow: 0 0 25px var(--neon-pink);
+}
+
+.boton, .boton-proyecto {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--neon-red);
+    background: transparent;
+    border: 2px solid var(--neon-red);
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 0 10px var(--neon-red);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.boton:hover, .boton-proyecto:hover {
+    color: #000;
+    background-color: var(--neon-red);
+    box-shadow: 
+        0 0 20px var(--neon-red),
+        0 0 35px var(--neon-red);
+}
+
+.sobremi .titulo-seccion p {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+}
+
+.tecnologias {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.tarjeta-tec {
+    background-color: var(--bg-card);
+    border: 1px solid var(--neon-red);
+    padding: 2rem;
+    box-shadow: 0 0 10px rgba(255, 0, 85, 0.3);
+    transition: all 0.3s ease;
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%);
+}
+
+.tarjeta-tec:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px var(--neon-red);
+    border-color: var(--neon-pink);
+}
+
+.icono-tec {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.icono-tec i {
+    margin-right: 0.5rem;
+    filter: drop-shadow(0 0 8px var(--neon-red));
+}
+
+.tarjeta-tec h3 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.tarjeta-tec p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+
+.lista-proyectos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.tarjeta-proyecto {
+    background-color: var(--bg-card);
+    border: 2px solid var(--neon-red);
+    padding: 2rem;
+    box-shadow: 0 0 15px rgba(255, 0, 85, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.3s ease;
+}
+
+.tarjeta-proyecto:hover {
+    box-shadow: 0 0 25px var(--neon-red);
+}
+
+.tarjeta-proyecto h3 {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 5px var(--neon-red);
+}
+
+.tarjeta-proyecto p {
+    color: var(--text-secondary);
+    margin-bottom: 1.8rem;
+}
+
+.form-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    max-width: 650px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    color: var(--text-primary);
+    margin-bottom: 0.4rem;
+    text-transform: uppercase;
+}
+
+.campo input, 
+.campo textarea {
+    background-color: rgba(10, 1, 6, 0.8);
+    border: 1px solid var(--neon-red);
+    padding: 0.9rem;
+    color: #fff;
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    box-shadow: inset 0 0 5px rgba(255, 0, 85, 0.2);
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.campo input:focus, 
+.campo textarea:focus {
+    border-color: var(--neon-pink);
+    box-shadow: 
+        0 0 12px var(--neon-red),
+        inset 0 0 8px var(--neon-red);
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+#footer {
+    border-top: 2px solid var(--neon-red);
+    box-shadow: 0 0 15px var(--neon-red);
+    padding: 2rem 5%;
+    background-color: #050003;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+#footer p {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    letter-spacing: 1px;
+}
+
+.redes-sociales a {
+    color: var(--neon-red);
+    transition: all 0.3s ease;
+}
+
+.redes-sociales a:hover {
+    color: var(--text-primary);
+    filter: drop-shadow(0 0 10px var(--neon-red));
+    transform: scale(1.15);
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN
+   ========================================================================== */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .nav a {
+        margin: 0 0.5rem;
+        font-size: 0.9rem;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    section {
+        padding: 4rem 6%;
+    }
+}

@@ -11,10 +11,18 @@
     <header class="header">
         <div class="logo">
             <strong>VisviriDev</strong>
-        </div> <!-- CORRECCIÓN 1: Se cerró el div del logo que faltaba -->
-        <nav class="nav">
+        </div>
+         <!-- CORRECCIÓN 1: Se cerró el div del logo que faltaba -->
+        <div class="audio-player">
+            <audio controls preload="metadata"> 
+                <source src="assets/Raiden OST- Gallantry (Stages 1 & 4).mp3" type="audio/mpeg">
+                Tu navegador no soporta el elemento de audio.
+            </audio>
+        </div>
+         <nav class="nav">
             <a href="#inicio">Inicio</a>
             <a href="#sobremi">Sobre mí</a>
+            <a href="#habilidades">Habilidades</a>
             <a href="#proyectos">Proyectos</a>
             <a href="#contacto">Contáctame</a>
         </nav>
@@ -44,6 +52,7 @@
         </section>
 
         <section class="habilidades" id="habilidades">
+            <h2>Stack tecnológico: </h2>
             <ul class="tecnologias">
                 <li class="tarjeta-tec">
                     <div class="icono-tec">
@@ -85,6 +94,22 @@
 
         <section class="contacto" id="contacto">
             <h2>Contacto</h2>
+            <p>¿Tienes alguna consulta o propuesta de proyecto? Envíame un mensaje:</p>
+            <form action="#" method="POST" class="form-contacto">
+                <div class="campo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="campo">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="campo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="boton">Enviar Mensaje</button>
+            </form>
         </section>
     </main>
 
