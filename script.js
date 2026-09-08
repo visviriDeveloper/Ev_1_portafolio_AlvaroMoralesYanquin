@@ -35,15 +35,17 @@ formulario.addEventListener("submit", function(evento){
         limpiarError(nombre)
     }
 
-    if(mensajeValor.length === 0){
-        mostrarError(mensaje, "El mensaje no puede estar vacio");
+   if (mensajeValor.length === 0) {
+        mostrarError(mensaje, "El mensaje no puede estar vacío.");
         formularioValido = false;
-
-    }else if (mensajeValor.length < 10){
+    } else if (mensajeValor.length < 10) {
         mostrarError(mensaje, "Ingrese un mensaje con al menos 10 caracteres o más.");
         formularioValido = false;
-
-    if(!formularioValido){
+    } else {
+        limpiarError(mensaje);
+    }
+    
+    if (!formularioValido) {
         evento.preventDefault();
         resultado.classList.remove("visible");
         return;

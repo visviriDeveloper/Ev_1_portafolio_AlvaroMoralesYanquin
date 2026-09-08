@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
 
-
 :root {
     --bg-main: #0a0106;
     --bg-card: rgba(20, 2, 12, 0.85);
@@ -16,16 +15,13 @@
     --font-mono: 'Share Tech Mono', monospace;
 }
 
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     scroll-behavior: smooth;
 }
-section {
-    scroll-margin-top: 90px;
-}
+
 body {
     background-color: var(--bg-main);
     color: var(--text-primary);
@@ -39,11 +35,15 @@ body {
     background-position: center center;
 }
 
+/* Efecto scanlines estilo CRT */
 body::before {
     content: " ";
     display: block;
     position: fixed;
-    top: 0; left: 0; bottom: 0; right: 0;
+    top: 0; 
+    left: 0; 
+    bottom: 0; 
+    right: 0;
     background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%);
     background-size: 100% 4px;
     z-index: 1000;
@@ -51,11 +51,11 @@ body::before {
     opacity: 0.6;
 }
 
-
 ::selection {
     background-color: var(--neon-red);
     color: #000;
 }
+
 
 .header {
     position: fixed;
@@ -64,7 +64,7 @@ body::before {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1.2rem 5%;
+    padding: 1rem 5%;
     background-color: rgba(10, 1, 6, 0.95);
     border-bottom: 2px solid var(--neon-red);
     box-shadow: 0 0 15px var(--neon-red);
@@ -85,6 +85,18 @@ body::before {
         0 0 20px var(--neon-red);
 }
 
+
+.audio-player audio {
+    height: 32px;
+    filter: invert(1) hue-rotate(140deg);
+    opacity: 0.85;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+}
+
 .nav a {
     color: var(--text-primary);
     text-decoration: none;
@@ -101,6 +113,7 @@ body::before {
     text-shadow: 0 0 8px var(--neon-red);
 }
 
+
 main {
     padding-top: 80px;
 }
@@ -109,6 +122,7 @@ section {
     padding: 5rem 10%;
     max-width: 1200px;
     margin: 0 auto;
+    scroll-margin-top: 100px;
 }
 
 h2 {
@@ -185,6 +199,7 @@ h2::after {
     box-shadow: 0 0 25px var(--neon-pink);
 }
 
+
 .boton, .boton-proyecto {
     display: inline-block;
     padding: 0.8rem 2rem;
@@ -200,7 +215,7 @@ h2::after {
     cursor: pointer;
     box-shadow: 0 0 10px var(--neon-red);
     transition: all 0.3s ease;
-    position: relative;
+    text-align: center;
 }
 
 .boton:hover, .boton-proyecto:hover {
@@ -297,6 +312,7 @@ h2::after {
     margin-bottom: 1.8rem;
 }
 
+
 .form-contacto {
     display: flex;
     flex-direction: column;
@@ -340,9 +356,35 @@ h2::after {
         inset 0 0 8px var(--neon-red);
 }
 
-/* ==========================================================================
-   FOOTER
-   ========================================================================== */
+.campo input.invalido,
+.campo textarea.invalido {
+    border-color: #ff3333;
+    box-shadow: 0 0 10px rgba(255, 51, 51, 0.6);
+}
+
+.error {
+    color: #ff4d6d;
+    font-size: 0.85rem;
+    margin-top: 0.3rem;
+    min-height: 1.2rem;
+    display: block;
+}
+
+.resultado {
+    display: none;
+    font-family: var(--font-heading);
+    padding: 0.8rem;
+    margin-top: 1rem;
+    border: 1px solid var(--neon-red);
+    background: rgba(255, 0, 85, 0.1);
+    text-align: center;
+    color: var(--neon-pink);
+}
+
+.resultado.visible {
+    display: block;
+}
+
 #footer {
     border-top: 2px solid var(--neon-red);
     box-shadow: 0 0 15px var(--neon-red);
@@ -374,53 +416,53 @@ h2::after {
 }
 
 
-.campo input.invalido,
-.campo textarea.invalido {
-    border-color: #ff3333;
-    box-shadow: 0 0 10px rgba(255, 51, 51, 0.6);
-}
-
-.error {
-    color: #ff4d6d;
-    font-size: 0.85rem;
-    margin-top: 0.3rem;
-    min-height: 1.2rem;
-    display: block;
-}
-
-.resultado {
-    display: none;
-    font-family: var(--font-heading);
-    padding: 0.8rem;
-    margin-top: 1rem;
-    border: 1px solid var(--neon-red);
-    background: rgba(255, 0, 85, 0.1);
-    text-align: center;
-    color: var(--neon-pink);
-}
-
-.resultado.visible {
-    display: block;
-}
-/* ==========================================================================
-   RESPONSIVE DESIGN
-   ========================================================================== */
 @media (max-width: 768px) {
     .header {
         flex-direction: column;
         gap: 0.8rem;
+        padding: 1rem;
+    }
+
+    .audio-player audio {
+        width: 240px;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
     .nav a {
-        margin: 0 0.5rem;
+        margin: 0.3rem 0.5rem;
         font-size: 0.9rem;
     }
 
-    .hero h1 {
-        font-size: 2.2rem;
+    main {
+        padding-top: 140px; 
     }
 
     section {
-        padding: 4rem 6%;
+        padding: 3rem 6%;
+    }
+
+    .hero h1 {
+        font-size: 2.1rem;
+        letter-spacing: 2px;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto !important;
+        transition: none !important;
+        animation: none !important;
     }
 }
