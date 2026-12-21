@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de Álvaro Morales (VisviriDev), estudiante de Ingeniería en Informática en Duoc UC Puerto Montt en búsqueda de práctica profesional como Analista Programador. Proyectos en Java, Spring Boot, Node.js, React y Docker.">
     <title>Álvaro Morales Yanquin / VisviriDev</title>
     <script src="script.js" defer></script>
     <link rel="stylesheet" href="css/styles.css">
@@ -13,14 +14,13 @@
         <div class="logo">
             <strong>VisviriDev</strong>
         </div>
-         <!-- CORRECCIÓN 1: Se cerró el div del logo que faltaba -->
         <div class="audio-player">
-            <audio controls preload="metadata"> 
+            <audio controls preload="metadata">
                 <source src="assets/Raiden OST- Gallantry (Stages 1 & 4).mp3" type="audio/mpeg">
                 Tu navegador no soporta el elemento de audio.
             </audio>
         </div>
-         <nav class="nav">
+        <nav class="nav">
             <a href="#inicio">Inicio</a>
             <a href="#sobremi">Sobre mí</a>
             <a href="#habilidades">Habilidades</a>
@@ -32,13 +32,14 @@
     <main>
         <section class="hero" id="inicio">
             <h1>Álvaro Morales Yanquin</h1>
-            
-            <p>Estudiante de Ingeniería Informática en Duoc UC - Puerto Montt</p>
+
+            <p class="hero-carrera">Estudiante de Ingeniería Informática en Duoc UC - Puerto Montt</p>
+            <p class="hero-subtitulo">En búsqueda de práctica profesional — Analista Programador</p>
 
             <div>
-                <img src="assets/header_logo.png" alt="Foto de perfil" class="hero-img">
+                <img src="assets/IMG-20260818-WA0024.jpg" alt="Álvaro Morales Yanquin con su gato" class="hero-img">
             </div>
-    
+
             <a href="#sobremi" class="boton">Saber más</a>
         </section>
 
@@ -46,14 +47,13 @@
             <div class="titulo-seccion">
                 <h2>Hola, soy VisviriDev</h2>
                 <p>
-                    Fiel al aprendizaje continuo. <br>
-                    En progreso de ser un desarrollador FullStack, entre las tecnologías actuales que manejo están:
+                    Soy Álvaro Morales (VisviriDev), estudiante de Ingeniería en Informática en Duoc UC Puerto Montt en búsqueda de mi práctica profesional como <strong>Analista Programador</strong>. Desarrollo aplicaciones backend y full-stack con Java, Spring Boot, Node.js, Express, React y bases de datos SQL/NoSQL, aplicando arquitectura limpia, pruebas automatizadas y Docker. Desde enero de 2025 compatibilizo la carrera con mi trabajo en Hiper Lider (Walmart Chile), fortaleciendo la gestión del tiempo, el trabajo en equipo y la resolución de problemas bajo presión.
                 </p>
             </div>
         </section>
 
         <section class="habilidades" id="habilidades">
-            <h2>Stack tecnológico: </h2>
+            <h2>Stack tecnológico:</h2>
             <ul class="tecnologias">
                 <li class="tarjeta-tec">
                     <div class="icono-tec">
@@ -61,15 +61,33 @@
                         <i class="devicon-spring-plain colored"></i>
                     </div>
                     <h3>Java / Spring</h3>
-                    <p>Desarrollo backend robusto, creación de APIs RESTful y lógica de negocio.</p>
+                    <p>Desarrollo backend robusto, microservicios, APIs RESTful y lógica de negocio.</p>
                 </li>
 
                 <li class="tarjeta-tec">
                     <div class="icono-tec">
+                        <i class="devicon-nodejs-plain colored"></i>
+                        <i class="devicon-javascript-plain colored"></i>
+                    </div>
+                    <h3>Node.js / Express</h3>
+                    <p>APIs REST con validación Zod, autenticación JWT en cookies HttpOnly y Swagger/OpenAPI.</p>
+                </li>
+
+                <li class="tarjeta-tec">
+                    <div class="icono-tec">
+                        <i class="devicon-react-original colored"></i>
+                    </div>
+                    <h3>React / Vite</h3>
+                    <p>Interfaces SPA con React 19, React Router, React Hook Form, Bootstrap 5 y Vitest.</p>
+                </li>
+
+                <li class="tarjeta-tec">
+                    <div class="icono-tec">
+                        <i class="devicon-postgresql-plain colored"></i>
                         <i class="devicon-sqlite-plain colored"></i>
                     </div>
-                    <h3>SQL</h3>
-                    <p>Diseño de bases de datos relacionales, consultas estructuradas y optimización.</p>
+                    <h3>SQL / NoSQL</h3>
+                    <p>Diseño relacional y transacciones en PostgreSQL, Oracle SQL, SQLite y MongoDB.</p>
                 </li>
 
                 <li class="tarjeta-tec">
@@ -77,7 +95,15 @@
                         <i class="devicon-docker-plain colored"></i>
                     </div>
                     <h3>Docker</h3>
-                    <p>Contenedorización de aplicaciones y gestión de entornos de desarrollo aislados.</p>
+                    <p>Contenedorización de aplicaciones y entornos reproducibles con Docker Compose.</p>
+                </li>
+
+                <li class="tarjeta-tec">
+                    <div class="icono-tec">
+                        <i class="devicon-git-plain colored"></i>
+                    </div>
+                    <h3>Git / CI-CD</h3>
+                    <p>Control de versiones, GitHub Actions, análisis con SonarCloud y pruebas automatizadas.</p>
                 </li>
             </ul>
         </section>
@@ -85,20 +111,32 @@
         <section class="proyectos" id="proyectos">
             <h2>Proyectos</h2>
             <div class="lista-proyectos">
-                <div class="tarjeta-proyecto">
-                    <h3>Gamerbox</h3>
-                    <p>Es una plataforma social orientada a jugadores de videojuegos, diseñada para resolver la fragmentación en el seguimiento del progreso (backlogs) a través de distintas plataformas (PlayStation, Xbox, Nintendo, PC).</p>
+                <article class="tarjeta-proyecto">
+                    <h3>AquaChile — Portal Psicolaboral</h3>
+                    <p><em>Agosto 2026 – Diciembre 2026 · Proyecto Full-Stack (4° Semestre)</em></p>
+                    <p>Portal web de reclutamiento y evaluación con roles (analista y evaluador), carga privada de CV en PDF y análisis asistido por Gemini bajo revisión humana.</p>
+                    <p><strong>Logros:</strong> 97,09 % de cobertura en backend (20/20 pruebas) y 88,99 % en frontend (122/122 pruebas), con 0 vulnerabilidades en npm audit.</p>
+                    <p><strong>Stack:</strong> Node.js 24 · Express 5 · React 19 · SQLite · Zod · Gemini</p>
+                    <a href="https://github.com/visviriDeveloper/ProyectoAquaChileFullStack" target="_blank" rel="noopener noreferrer" class="boton-proyecto">Ver Repositorio</a>
+                </article>
+
+                <article class="tarjeta-proyecto">
+                    <h3>GamerBox — Plataforma de Microservicios</h3>
+                    <p><em>Abril 2026 – Julio 2026 · Proyecto Full-Stack</em></p>
+                    <p>Plataforma social para centralizar el seguimiento de videojuegos (backlogs) entre PC y consolas, construida con 8 microservicios independientes y API Gateway.</p>
+                    <p><strong>Logros:</strong> Arquitectura modular desacoplada documentada con Swagger/OpenAPI y desplegada con Docker Compose.</p>
+                    <p><strong>Stack:</strong> Java 17 · Spring Boot · PostgreSQL · Swagger/OpenAPI · Docker Compose</p>
                     <a href="https://github.com/visviriDeveloper/DSY1103-Gamerbox-07" target="_blank" rel="noopener noreferrer" class="boton-proyecto">Ver Repositorio</a>
-                </div>
+                </article>
             </div>
         </section>
 
         <section class="contacto" id="contacto">
             <h2>Contacto</h2>
             <p>¿Tienes alguna consulta o propuesta de proyecto? Envíame un mensaje:</p>
-            <form   id="formularioContacto"
-            action="https://formsubmit.co/al.moralesy@duocuc.cl"
-            method="POST"class="form-contacto">
+            <form id="formularioContacto"
+                action="https://formsubmit.co/al.moralesy@duocuc.cl"
+                method="POST" class="form-contacto">
 
                 <input type="hidden" name="_subject" value="Nuevo mensaje desde mi portafolio">
                 <input type="hidden" name="_captcha" value="false">
@@ -106,8 +144,6 @@
 
                 <div class="campo">
                     <label for="nombre">Nombre</label>
-                    
-                    
                     <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required>
                     <small id="errorNombre" class="error"></small>
                 </div>
@@ -125,11 +161,8 @@
 
                 <button type="submit" class="boton">Enviar Mensaje</button>
                 <div id="resultado" class="resultado"></div>
-
             </form>
-
         </section>
-
     </main>
 
     <footer id="footer">
@@ -137,10 +170,4 @@
         <div class="redes-sociales">
             <a href="https://github.com/visviriDeveloper" target="_blank" rel="noopener noreferrer" aria-label="GitHub de VisviriDev">
                 <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                </svg>
-            </a>
-        </div>
-    </footer>
-</body>
-</html>
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.
