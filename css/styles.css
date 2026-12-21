@@ -58,6 +58,9 @@ body::before {
     color: #000;
 }
 
+/* =========================
+   HEADER & NAVBAR
+========================= */
 .header {
     position: fixed;
     top: 0;
@@ -67,7 +70,7 @@ body::before {
     justify-content: space-between;
     align-items: center;
     gap: 1rem;
-    padding: 1rem 5%;
+    padding: 0.75rem 5%;
     background-color: rgba(10, 1, 6, 0.95);
     border-bottom: 2px solid var(--neon-red);
     box-shadow: 0 0 15px var(--neon-red);
@@ -134,27 +137,30 @@ body::before {
     text-shadow: 0 0 8px var(--neon-red);
 }
 
+/* =========================
+   LAYOUT GENERAL & TÍTULOS
+========================= */
 main {
-    padding-top: 90px;
+    padding-top: 70px;
 }
 
 section {
-    padding: 5rem 10%;
-    max-width: 1200px;
-    margin: 0 auto;
-    scroll-margin-top: 100px;
+    padding: 1.25rem 1.5rem 2rem;
+    max-width: 920px;
+    margin: 0 auto 3.5rem;
+    scroll-margin-top: 70px;
 }
 
 h2 {
     font-family: var(--font-heading);
-    font-size: 2.2rem;
+    font-size: 1.9rem;
     text-transform: uppercase;
     letter-spacing: 3px;
     color: var(--text-primary);
     text-shadow:
         0 0 5px var(--neon-red),
         0 0 15px var(--neon-red);
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
     position: relative;
     display: inline-block;
 }
@@ -162,7 +168,7 @@ h2 {
 h2::after {
     content: '';
     position: absolute;
-    bottom: -8px;
+    bottom: -6px;
     left: 0;
     width: 100%;
     height: 3px;
@@ -170,6 +176,9 @@ h2::after {
     box-shadow: 0 0 10px var(--neon-red);
 }
 
+/* =========================
+   HERO
+========================= */
 .hero {
     min-height: 85vh;
     display: flex;
@@ -200,6 +209,19 @@ h2::after {
     margin-bottom: 2rem;
 }
 
+.hero .hero-carrera {
+    margin-bottom: 0.45rem;
+}
+
+.hero .hero-subtitulo {
+    font-size: 1.05rem;
+    color: var(--neon-pink);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(255, 0, 85, 0.7);
+    margin-bottom: 2rem;
+}
+
 .hero-img {
     width: 220px;
     height: 220px;
@@ -216,6 +238,7 @@ h2::after {
     transform: scale(1.05) rotate(2deg);
     box-shadow: 0 0 25px var(--neon-pink);
 }
+
 
 .boton,
 .boton-proyecto {
@@ -245,23 +268,33 @@ h2::after {
         0 0 35px var(--neon-red);
 }
 
+/* =========================
+   SOBRE MÍ
+========================= */
 .sobremi .titulo-seccion p {
     font-size: 1.2rem;
     color: var(--text-secondary);
+    max-width: 780px;
+    line-height: 1.75;
 }
+
+.sobremi .titulo-seccion strong {
+    color: var(--text-primary);
+}
+
 
 .tecnologias {
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-    gap: 2rem;
-    margin-top: 2rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+    margin-top: 0;
 }
 
 .tarjeta-tec {
     background-color: var(--bg-card);
     border: 1px solid var(--neon-red);
-    padding: 2rem;
+    padding: 1.15rem 1.4rem;
     box-shadow: 0 0 10px rgba(255, 0, 85, 0.3);
     transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
     clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%);
@@ -277,8 +310,8 @@ h2::after {
     display: flex;
     align-items: center;
     gap: 0.6rem;
-    font-size: 3rem;
-    margin-bottom: 1rem;
+    font-size: 2.2rem;
+    margin-bottom: 0.55rem;
 }
 
 .icono-tec i {
@@ -287,21 +320,25 @@ h2::after {
 
 .tarjeta-tec h3 {
     font-family: var(--font-heading);
-    font-size: 1.3rem;
+    font-size: 1.15rem;
     color: #fff;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.35rem;
 }
 
 .tarjeta-tec p {
     color: var(--text-secondary);
-    font-size: 0.95rem;
+    font-size: 0.88rem;
+    line-height: 1.45;
 }
 
+/* =========================
+   PROYECTOS
+========================= */
 .lista-proyectos {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     gap: 2rem;
-    margin-top: 1.5rem;
+    margin-top: 0;
 }
 
 .tarjeta-proyecto {
@@ -340,11 +377,12 @@ h2::after {
     margin-top: auto;
 }
 
+
 .form-contacto {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
-    margin-top: 1.5rem;
+    margin-top: 0;
     max-width: 650px;
 }
 
@@ -412,6 +450,7 @@ h2::after {
     display: block;
 }
 
+
 #footer {
     border-top: 2px solid var(--neon-red);
     box-shadow: 0 0 15px var(--neon-red);
@@ -442,27 +481,6 @@ h2::after {
     transform: scale(1.15);
 }
 
-.hero .hero-carrera {
-    margin-bottom: 0.45rem;
-}
-
-.hero .hero-subtitulo {
-    font-size: 1.05rem;
-    color: var(--neon-pink);
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    text-shadow: 0 0 8px rgba(255, 0, 85, 0.7);
-    margin-bottom: 2rem;
-}
-
-.sobremi .titulo-seccion p {
-    max-width: 780px;
-    line-height: 1.75;
-}
-
-.sobremi .titulo-seccion strong {
-    color: var(--text-primary);
-}
 
 @media (max-width: 1024px) {
     .header {
@@ -471,11 +489,11 @@ h2::after {
     }
 
     main {
-        padding-top: 145px;
+        padding-top: 140px;
     }
 
     section {
-        scroll-margin-top: 150px;
+        scroll-margin-top: 140px;
     }
 }
 
@@ -505,8 +523,8 @@ h2::after {
     }
 
     section {
-        padding: 3rem 6%;
-        scroll-margin-top: 200px;
+        padding: 1.25rem 6% 2rem;
+        scroll-margin-top: 195px;
     }
 
     .hero h1 {
@@ -518,6 +536,10 @@ h2::after {
         font-size: 1.1rem;
     }
 
+    .hero .hero-subtitulo {
+        font-size: 0.95rem;
+    }
+
     .hero-img {
         width: 185px;
         height: 185px;
@@ -525,6 +547,10 @@ h2::after {
 
     h2 {
         font-size: 1.8rem;
+    }
+
+    .tecnologias {
+        grid-template-columns: 1fr;
     }
 }
 
